@@ -11,8 +11,8 @@ public class LoginPage {
     private final By password = By.id("password");
     private final By loginButton = By.id("login-button");
     // Variables
-    private WebDriver driver;
-    private ActionsBot actionsBot;
+    protected WebDriver driver;
+    protected ActionsBot actionsBot;
 
     // Constructor
     public LoginPage(WebDriver driver) {

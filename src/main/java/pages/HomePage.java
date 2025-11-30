@@ -8,8 +8,8 @@ import org.testng.Assert;
 public class HomePage {
     private final By addToCartButton = By.xpath("//div[.='Sauce Labs Backpack']//following::button[1]");
     private final By cartIcon = By.xpath("//*[@id=\"shopping_cart_container\"]/a");
-    private WebDriver driver;
-    private ActionsBot actionsBot;
+    protected WebDriver driver;
+    protected ActionsBot actionsBot;
 
     // constructor:
     public HomePage(WebDriver driver) {

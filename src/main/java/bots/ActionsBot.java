@@ -6,8 +6,8 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.interactions.Actions;
 
 public class ActionsBot {
-    private WebDriver driver;
-    private WaitBot waitbot;
+    protected WebDriver driver;
+    protected WaitBot waitbot;
 
     public ActionsBot(WebDriver driver) {
         this.driver = driver;
